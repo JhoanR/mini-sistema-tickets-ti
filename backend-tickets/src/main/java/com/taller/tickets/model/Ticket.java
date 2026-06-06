@@ -13,7 +13,7 @@ public class Ticket {
     private String nombre;
     private String tipo;
     private String descripcion;
-    private String priodidad;
+    private String prioridad;
     private String estado;
 
     public Ticket(){
@@ -25,7 +25,7 @@ public class Ticket {
         this.nombre = nombre;
         this.tipo = tipo;
         this.descripcion = descripcion;
-        this.priodidad = prioridad;
+        this.prioridad = prioridad;
         this.estado = estado;
     }
 
@@ -61,12 +61,12 @@ public class Ticket {
         this.descripcion = descripcion;
     }
 
-    public String getPriodidad() {
-        return priodidad;
+    public String getPrioridad() {
+        return prioridad;
     }
 
-    public void setPriodidad(String priodidad) {
-        this.priodidad = priodidad;
+    public void setPrioridad(String prioridad) {
+        this.prioridad = prioridad;
     }
 
     public String getEstado() {

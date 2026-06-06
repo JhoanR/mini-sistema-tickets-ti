@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Sistema de Tickets TI</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<main class="contenedor">
+    <section class="encabezado">
+        <h1>Mini Sistema de Tickets TI</h1>
+        <p>Registra solicitudes o incidencias tecnológicas y visualízalas en una lista.</p>
+    </section>
+
+    <section class="tarjeta">
+        <h2>Registrar nuevo ticket</h2>
+
+        <form id="ticketForm">
+            <div class="grupo-formulario">
+                <label for="nombre">Nombre del solicitante</label>
+                <input type="text" id="nombre" placeholder="Ejemplo: Juan Pérez">
+            </div>
+
+            <div class="grupo-formulario">
+                <label for="tipo">Tipo de solicitud</label>
+                <select id="tipo">
+                    <option value="">Seleccione una opción</option>
+                    <option value="Soporte técnico">Soporte técnico</option>
+                    <option value="Incidencia de software">Incidencia de software</option>
+                    <option value="Incidencia de hardware">Incidencia de hardware</option>
+                    <option value="Acceso a sistemas">Acceso a sistemas</option>
+                    <option value="Otro">Otro</option>
+                </select>
+            </div>
+
+            <div class="grupo-formulario">
+                <label for="descripcion">Descripción</label>
+                <textarea id="descripcion" rows="4" placeholder="Describe brevemente el problema o solicitud"></textarea>
+            </div>
+
+            <div class="grupo-formulario">
+                <label for="prioridad">Prioridad</label>
+                <select id="prioridad">
+                    <option value="">Seleccione una prioridad</option>
+                    <option value="Baja">Baja</option>
+                    <option value="Media">Media</option>
+                    <option value="Alta">Alta</option>
+                </select>
+            </div>
+
+            <button type="submit">Registrar ticket</button>
+        </form>
+
+        <p id="mensaje" class="mensaje"></p>
+    </section>
+
+    <section class="tarjeta">
+        <div class="titulo-listado">
+            <h2>Tickets registrados</h2>
+            <button id="btnActualizar" class="boton-secundario">Actualizar lista</button>
+        </div>
+
+        <div id="listaTickets" class="lista-tickets">
+            <p class="texto-vacio">Aún no hay tickets registrados.</p>
+        </div>
+    </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
